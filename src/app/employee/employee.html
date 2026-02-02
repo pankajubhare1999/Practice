@@ -1,0 +1,17 @@
+<
+<ul>
+  <li *ngFor="let emp of employees">
+    {{ emp.id }} - {{ emp.name }}
+  </li>
+</ul>
+  
+<table border="1" style="text-align:center";> Employee data sheet
+<tr>
+  <th>emplyee id</th>
+  <th>emplyee Name</th>
+</tr>
+<tr *ngFor="let emp of employees">
+  <td>{{emp.id}}</td>
+  <td>{{ emp.name }}</td>
+</tr>
+</table>
